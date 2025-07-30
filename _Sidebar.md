@@ -38,22 +38,22 @@
 
 ### 상태 관리
 
-- [[Zustand 상태 관리](Zustand-State-Management)
-- [[React Query 데이터 패칭](React-Query-Data-Fetching)
-- [[폼 관리 (React Hook Form)](Form-Management)
+- [Zustand 상태 관리](Zustand-State-Management)
+- [React Query 데이터 패칭](React-Query-Data-Fetching)
+- [폼 관리 (React Hook Form)](Form-Management)
 
 ### 테스팅
 
-- [[테스트 전략](Testing-Strategy)
-- [[Vitest 설정 및 사용법](Vitest-Setup)
-- [[React Testing Library](React-Testing-Library)
+- [테스트 전략](Testing-Strategy)
+- [Vitest 설정 및 사용법](Vitest-Setup)
+- [React Testing Library](React-Testing-Library)
 
 ## 🎨 UI/UX 가이드
 
-- [[디자인 시스템](Design-System)
-- [[컴포넌트 라이브러리](Component-Library)
-- [[아이콘 사용법](Icon-Usage)
-- [[애니메이션 가이드](Animation-Guide)
+- [디자인 시스템](Design-System)
+- [컴포넌트 라이브러리](Component-Library)
+- [아이콘 사용법](Icon-Usage)
+- [애니메이션 가이드](Animation-Guide)
 
 ## 📝 API 및 데이터
 
